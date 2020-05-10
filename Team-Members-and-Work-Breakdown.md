@@ -1,7 +1,7 @@
 ## Team Members
-* Rasheeq Ahmed
-* Hari Sachdeva
-* Eric Chen
+* Rasheeq Ahmed - Team Lead
+* Hari Sachdeva - Frontend Lead
+* Eric Chen - Backend Lead
 
 ### May 10
 * Feature Design 
