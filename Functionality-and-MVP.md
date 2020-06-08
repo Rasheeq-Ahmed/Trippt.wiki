@@ -4,7 +4,7 @@ Functionality and MVP
 3. Simple Itinerary CRUD
 * User creates, edits, updates, a destroys their trip
 4. Experiences (Sourced by Backend APIs)
-* Food
-* Popular Landmarks
-* Social
-* Events
+* Attractions
+* Restaurants
+* Nightlife
+
